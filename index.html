@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sorry ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+            background: #ffe6eb;
+        }
+
+        .page {
+            display: none;
+            padding: 40px;
+        }
+
+        .active {
+            display: block;
+        }
+
+        h1 {
+            color: #ff4d6d;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 40px;
+            padding: 12px 25px;
+            font-size: 18px;
+            background: #ff4d6d;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .emoji {
+            font-size: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+    <div class="emoji">🌸🧸🌸</div>
+    <h1>Sorry ❤️</h1>
+    <div class="emoji">🧸🌸🧸</div>
+
+    <button onclick="nextPage(2)">Next ➡️</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+    <h1>For You ❤️</h1>
+
+    <p>
+    mujhe malum h tumko hurt hua bura lga mene jbi tumse rudely baat kiya jhagde mein extremely sry for that.<br><br>
+
+    tumko syd aisa lgta hoga ki nhi change hoga but belive me meh bahot khoshish kr rha hu apne anger issue ko control krneko.<br><br>
+
+    tumko syd lgta nhi meh controll krta bhi hu ki nhi but belive me meh kr rha hu mene baht efforts kiye h tumahre just because mujhe acha lgta h aur tum khush rho islye.<br><br>
+
+    rahi baat hurt ki aarifa mene tumko kbhi bhi glt treat nhi kiya h bss gusse m mera control nhi ho pata islye mene tumse bahot bure tarike se baat kiya.<br><br>
+
+    baki din baki time mene tumko kbhi glt treat nhi kiya aur sorrry joh bhi mene jhagda kiya.<br><br>
+
+    apne anger issue ko control krne ke liye yoga clases ka membership tk liya h just 15 days ik 15 days kam h pr result atleast ayega.<br><br>
+
+    anger issue control krneka yehi ek raste h joh meditation islye mene yoga classes so tht mujhe me changes ho.<br><br>
+
+    meh itni asaani se give up krne wala insaan nhi hu.<br><br>
+
+    meh bahot chote waqt ke liye tumahre sth hu muje itni jldi give up nhi krna.<br><br>
+
+    aur tumne male ego ki baat bhi boli mujhme jb mene phele ego nhi rkha toh ab meh kyu rkhoga nhi h ego mujme tumahre liye...<br><br>
+
+    tumahre liye bss pyaar h aur mujhe malum h kahi na kahi tum interest mujjme kho dogi.<br><br>
+
+    tumahre liya itna asan hoga breakup ke liye lekin mere liye nhi.<br><br>
+
+    bss joh bhi likha mann se likha h aur meh bahot hardly try kr rha hu anger issue ko control krne.<br><br>
+
+    <b>I love you ❤️</b>
+    </p>
+
+    <button onclick="nextPage(3)">Next ➡️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+    <div class="emoji">🌸🌸🌸</div>
+    <h1>Take Care ❤️</h1>
+    <div class="emoji">🧸🌸🧸</div>
+</div>
+
+<script>
+function nextPage(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page' + page).classList.add('active');
+}
+</script>
+
+</body>
+</html>
